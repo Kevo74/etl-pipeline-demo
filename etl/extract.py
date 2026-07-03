@@ -10,5 +10,9 @@ def extract_csv(file_path):
     with open(file_path, newline='') as f:
         reader = csv.DictReader(f)
         for row in reader:
-            rows.append(row)
-    return rows
+            row.append(row)
+
+    ## These changes are done to test Feature Extract step Branch.
+
+    ## This is second change done to test Feature Extract step Branch.
+    return row
